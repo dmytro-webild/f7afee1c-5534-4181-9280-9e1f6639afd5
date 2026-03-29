@@ -108,7 +108,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "t1",          name: "Sarah J.",          role: "CEO",          testimonial: "The website built was absolutely incredible and doubled my traffic.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/close-up-headshot-of-a-professional-busi-1774810572141-742a89d6.png"},
+          id: "t1",          name: "Sarah J.",          role: "CEO",          testimonial: "The website built was absolutely incredible and doubled my traffic.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/close-up-headshot-of-a-professional-busi-1774810572141-742a89d6.png?_wi=1"},
         {
           id: "t2",          name: "Mark D.",          role: "Entrepreneur",          testimonial: "Super professional work and delivered on time. Highly recommended.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/close-up-headshot-of-a-tech-entrepreneur-1774810571687-709aff84.png"},
         {
@@ -116,7 +116,7 @@ export default function LandingPage() {
         {
           id: "t4",          name: "James P.",          role: "Startup Founder",          testimonial: "The best developer I have worked with so far. A truly seamless experience.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/close-up-headshot-of-a-business-marketin-1774810572223-887a578f.png"},
         {
-          id: "t5",          name: "Lucas R.",          role: "Marketing Director",          testimonial: "Transformed our digital presence completely. Professional and creative.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/close-up-headshot-of-a-professional-busi-1774810572141-742a89d6.png"},
+          id: "t5",          name: "Lucas R.",          role: "Marketing Director",          testimonial: "Transformed our digital presence completely. Professional and creative.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/close-up-headshot-of-a-professional-busi-1774810572141-742a89d6.png?_wi=2"},
       ]}
       title="Client Success Stories"
       description="Hear what our clients have to say about their experience working with our agency."
