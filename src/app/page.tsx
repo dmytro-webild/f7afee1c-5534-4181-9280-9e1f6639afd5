@@ -71,15 +71,15 @@ export default function LandingPage() {
           imageAlt: "Tech Workspace",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/a-landing-page-design-for-an-e-commerce--1774810574123-468ea579.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/a-landing-page-design-for-an-e-commerce--1774810574123-468ea579.png?_wi=1",
           imageAlt: "Landing Page Design",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/mobile-responsive-web-app-design-mockup--1774810572640-6aafea99.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/mobile-responsive-web-app-design-mockup--1774810572640-6aafea99.png?_wi=1",
           imageAlt: "Mobile App UI",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/a-dashboard-for-a-saas-platform-showing--1774810574840-a76f1c40.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/a-dashboard-for-a-saas-platform-showing--1774810574840-a76f1c40.png?_wi=1",
           imageAlt: "Data Analytics",
         },
       ]}
@@ -100,19 +100,19 @@ export default function LandingPage() {
           id: "p1",
           name: "Business Starter",
           price: "$999",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/a-landing-page-design-for-an-e-commerce--1774810574123-468ea579.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/a-landing-page-design-for-an-e-commerce--1774810574123-468ea579.png?_wi=2",
         },
         {
           id: "p2",
           name: "Professional SaaS",
           price: "$2,499",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/mobile-responsive-web-app-design-mockup--1774810572640-6aafea99.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/mobile-responsive-web-app-design-mockup--1774810572640-6aafea99.png?_wi=2",
         },
         {
           id: "p3",
           name: "Full Custom App",
           price: "$4,999",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/a-dashboard-for-a-saas-platform-showing--1774810574840-a76f1c40.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/a-dashboard-for-a-saas-platform-showing--1774810574840-a76f1c40.png?_wi=2",
         },
       ]}
       title="Our Website Solutions"
@@ -165,7 +165,7 @@ export default function LandingPage() {
           name: "Sarah J.",
           role: "CEO",
           testimonial: "The website built was absolutely incredible and doubled my traffic.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/close-up-headshot-of-a-professional-busi-1774810572141-742a89d6.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/close-up-headshot-of-a-professional-busi-1774810572141-742a89d6.png?_wi=1",
         },
         {
           id: "t2",
@@ -193,7 +193,7 @@ export default function LandingPage() {
           name: "Lucas R.",
           role: "Marketing Director",
           testimonial: "Transformed our digital presence completely. Professional and creative.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/close-up-headshot-of-a-professional-busi-1774810572141-742a89d6.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BdC2sgJfzslL1uB6ihoX666bdu/close-up-headshot-of-a-professional-busi-1774810572141-742a89d6.png?_wi=2",
         },
       ]}
       title="Client Success Stories"
